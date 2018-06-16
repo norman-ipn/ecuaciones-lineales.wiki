@@ -2,7 +2,7 @@
 
 Header:
 
- int concatenar (int a, int b);
+int concatenar (int a, int b); 
 
 La función tiene como argumentos:
 
