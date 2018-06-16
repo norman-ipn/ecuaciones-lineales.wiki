@@ -10,6 +10,7 @@ La función tiene como argumentos:
     b: variable de tipo entero.
 
 La función regresa un entero que es la concatenacion del primero seguido del segundo.
+
 Ejemplos:
 
 Si a = 1 y b = 34, la función devuelve 134.
