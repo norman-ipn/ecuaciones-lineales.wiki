@@ -1,4 +1,5 @@
-### **NO CONFUNDIR CON encontrarnumero.c**
+### NO CONFUNDIR CON encontrarnumero.c
+
 Header:
 
 `int
